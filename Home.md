@@ -1,3 +1,1 @@
-## Link to testpage:
-
-[[Testpage]]
+Link to [[README]]
